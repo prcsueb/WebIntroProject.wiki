@@ -6,3 +6,6 @@ URL : https://limitless-beach-87091.herokuapp.com/mongodb
 2.Dynos
 ![](https://github.com/prcsueb/WebIntroProject/blob/main/Screenshots/heroku.PNG)
 
+3.Deployed
+https://github.com/prcsueb/WebIntroProject/blob/main/Screenshots/Deployed.PNG
+
